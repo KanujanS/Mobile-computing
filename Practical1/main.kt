@@ -114,3 +114,17 @@ fun printPattern() {
         println()
     }
 }
+
+fun main() {
+
+    sumOfEvenNumbers(listOf(1, 2, 3, 4, 5, 6))
+    findMaximum(listOf(10, 45, 2, 99, 23))
+    fizzBuzz()
+    countVowels("Hello Kotlin World")
+    removeDuplicates(listOf(1, 2, 2, 3, 4, 4, 5))
+    reverseList(listOf("Apple", "Banana", "Cherry"))
+    factorial(5)
+    sumOfPositive(listOf(-3, 5, -1, 7, 9))
+    // numberGuessingGame()   // Uncomment to play
+    printPattern()
+}
